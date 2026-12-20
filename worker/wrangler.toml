@@ -1,0 +1,10 @@
+name = "fixit-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Sites allowed to call this proxy. Add your custom domain here when you get one.
+ALLOWED_ORIGINS = "https://debugdack.github.io,http://localhost:5173"
+
+# The API key is a secret, never put it in this file:
+#   npx wrangler secret put ANTHROPIC_API_KEY
